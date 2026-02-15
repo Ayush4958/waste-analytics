@@ -1,29 +1,122 @@
-# Waste Analytics Intelligence Dashboard
-  
-This is a project built with [Chef](https://chef.convex.dev) using [Convex](https://convex.dev) as its backend.
- You can find docs about Chef with useful information like how to deploy to production [here](https://docs.convex.dev/chef).
-  
-This project is connected to the Convex deployment named [`grateful-lyrebird-14`](https://dashboard.convex.dev/d/grateful-lyrebird-14).
-  
-## Project structure
-  
-The frontend code is in the `app` directory and is built with [Vite](https://vitejs.dev/).
-  
-The backend code is in the `convex` directory.
-  
-`npm run dev` will start the frontend and backend servers.
+# 🧠 Waste Analytics Intelligence Dashboard
 
-## App authentication
+A modern full-stack waste analytics dashboard designed to track, visualize, and analyze waste data in real time.
+Built with a TypeScript frontend, Tailwind CSS for styling, and Convex for backend/database functionality.
 
-Chef apps use [Convex Auth](https://auth.convex.dev/) with Anonymous auth for easy sign in. You may wish to change this before deploying your app.
+This project demonstrates scalable architecture, real-time data handling, and clean UI design for analytics-based applications.
 
-## Developing and deploying your app
+---
 
-Check out the [Convex docs](https://docs.convex.dev/) for more information on how to develop with Convex.
-* If you're new to Convex, the [Overview](https://docs.convex.dev/understanding/) is a good place to start
-* Check out the [Hosting and Deployment](https://docs.convex.dev/production/) docs for how to deploy your app
-* Read the [Best Practices](https://docs.convex.dev/understanding/best-practices/) guide for tips on how to improve you app further
+## 🚀 Features
 
-## HTTP API
+* 📊 Interactive waste analytics dashboard
+* 🔐 Authentication with Convex backend
+* ⚡ Real-time database updates
+* 🎨 Responsive UI using Tailwind CSS
+* 🧩 Modular TypeScript component structure
+* 🏗 Clean and scalable project architecture
 
-User-defined http routes are defined in the `convex/router.ts` file. We split these routes into a separate file from `convex/http.ts` to allow us to prevent the LLM from modifying the authentication routes.
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+* TypeScript
+* Vite
+* Tailwind CSS
+* HTML / CSS
+
+### Backend / Database
+
+* Convex
+
+---
+
+## 📁 Project Structure
+
+```
+waste-analytics/
+│
+├── src/                 # Application source code
+├── convex/              # Backend functions & database logic
+├── public/              # Static assets
+├── index.html           # Entry file
+├── vite.config.ts
+├── tailwind.config.js
+└── package.json
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/Ayush4958/waste-analytics.git
+cd waste-analytics
+```
+
+---
+
+### 2️⃣ Install dependencies
+
+```bash
+npm install
+```
+
+---
+
+### 3️⃣ Run the development server
+
+```bash
+npm run dev
+```
+
+---
+
+### 4️⃣ Open in browser
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🎯 What I Learned From This Project
+
+* Building a real analytics dashboard from scratch
+* Structuring scalable frontend applications
+* Integrating authentication + database services
+* Managing state and UI updates in real time
+* Writing clean modular TypeScript code
+
+---
+
+## 🔮 Future Improvements
+
+* 📈 Add advanced charts & analytics visualizations
+* 📤 Export reports (CSV / PDF)
+* 👥 Role-based admin controls
+* 🌐 Connect with real waste management datasets
+* 📱 Improve mobile responsiveness
+
+---
+
+## 🤝 Contributing
+
+Pull requests are welcome.
+If you want to add major changes, please open an issue first to discuss.
+
+---
+
+## 👨‍💻 Author
+
+**Ayush Bhandari**
+
+GitHub: https://github.com/Ayush4958
+
+---
+
+⭐ If you like this project, consider giving it a star!
