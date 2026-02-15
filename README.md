@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧠 Waste Analytics Intelligence Dashboard
 
 A modern full-stack waste analytics dashboard designed to track, visualize, and analyze waste data in real time.
@@ -120,3 +121,9 @@ GitHub: https://github.com/Ayush4958
 ---
 
 ⭐ If you like this project, consider giving it a star!
+=======
+# Waste Analytics Intelligence Dashboard
+  
+Uses Modern Auth and DB 
+-- Project Finished
+>>>>>>> 4b38849e9a1c28d9bc2b5d10aff86cb99c70e902
